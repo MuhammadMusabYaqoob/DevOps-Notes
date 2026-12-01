@@ -1,3 +1,5 @@
+> ⚠️ **Best Viewing Experience:** Please open this file in **Microsoft Edge** for the best Mermaid diagram rendering experience.
+
 # What is DevOps?
 
 - There are two terms:
