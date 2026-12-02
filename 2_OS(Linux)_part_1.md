@@ -990,4 +990,4 @@ Contains essential files required to start the Linux operating system, including
 | `/dev` | Device files |
 | `/boot` | Boot-related files |
 
-**Next Topic:** [Linux]()
+**Next Topic:** [Linux](https://github.com/MuhammadMusabYaqoob/DevOps-Notes/blob/main/3_Linux_part_2.md)
