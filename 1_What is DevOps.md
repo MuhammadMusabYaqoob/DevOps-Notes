@@ -674,4 +674,4 @@ on:
 This means:
 > Whenever someone pushes code to the main `branch`, the workflow starts.
 
-**Next Topic:** [Linux](https://github.com/MuhammadMusabYaqoob/DevOps-Notes/blob/main/2_OS(Linux).md)
+**Next Topic:** [Linux](https://github.com/MuhammadMusabYaqoob/DevOps-Notes/blob/main/2_OS(Linux)_part_1.md)
